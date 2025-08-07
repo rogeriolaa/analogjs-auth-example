@@ -65,14 +65,3 @@ Here are the key files involved in the authentication flow:
 ## Build
 
 Run `npm run build` to build the client/server project. The client build artifacts are located in the `dist/analog/public` directory. The server for the API build artifacts are located in the `dist/analog/server` directory.
-
-## Test
-
-Run `npm run test` to run unit tests with [Vitest](https://vitest.dev).
-
-## Community
-
--   Visit and Star the [GitHub Repo](https://github.com/analogjs/analog)
--   Join the [Discord](https://chat.analogjs.org)
--   Follow us on [Twitter](https://twitter.com/analogjs)
--   Become a [Sponsor](https://github.com/sponsors/brandonroberts)
